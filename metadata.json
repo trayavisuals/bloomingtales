@@ -1,0 +1,6 @@
+{
+  "name": "Blooming Tales",
+  "description": "Blooming Tales is a budget-friendly cafe & restaurant in BTM Layout, Bengaluru, offering bold street-food flavours, cafe comfort, and crowd-favourite street food twists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
